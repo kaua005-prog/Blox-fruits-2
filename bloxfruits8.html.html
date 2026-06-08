@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Formulário Blox Fruits</title>
+
+<style>
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* MENU SUPERIOR */
+
+.topo{
+    width:100%;
+    height:80px;
+
+    background:#111827;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 25px;
+
+    z-index:1000;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.logo{
+    color:gold;
+    font-size:28px;
+    font-weight:bold;
+    text-shadow:0 0 10px gold;
+}
+
+/* BOTÃO MENU */
+
+.menu-btn{
+    font-size:35px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.menu-btn:hover{
+    color:gold;
+    transform:scale(1.1);
+}
+
+/* MENU LATERAL */
+
+.sidebar{
+    position:fixed;
+
+    top:0;
+    left:-300px;
+
+    width:300px;
+    height:100vh;
+
+    background:#111827;
+
+    padding:25px;
+
+    transition:0.5s;
+
+    z-index:2000;
+
+    overflow-y:auto;
+
+    box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+
+.sidebar.ativo{
+    left:0;
+}
+
+/* FECHAR */
+
+.fechar{
+    font-size:32px;
+    cursor:pointer;
+    display:block;
+    margin-bottom:25px;
+}
+
+/* LINKS */
+
+.sidebar a{
+    display:block;
+
+    text-decoration:none;
+    color:white;
+
+    background:#1e293b;
+
+    margin-bottom:12px;
+    padding:15px;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+    font-size:18px;
+}
+
+.sidebar a:hover{
+    background:gold;
+    color:black;
+    transform:translateX(8px);
+}
+
+/* CONTEÚDO */
+
+.conteudo{
+    padding:120px 20px 40px;
+    max-width:900px;
+    margin:auto;
+}
+
+/* TOPO FORM */
+
+.banner{
+    background:linear-gradient(45deg,#2563eb,#0ea5e9);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    animation:fade 1.5s ease;
+
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+}
+
+.banner h1{
+    font-size:45px;
+    color:white;
+    text-shadow:0 0 10px black;
+}
+
+/* CARDS */
+
+.card{
+    background:#161b22;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    border:2px solid transparent;
+
+    animation:subir 1s ease;
+
+    transition:0.4s;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:gold;
+    box-shadow:0 0 20px rgba(255,215,0,0.4);
+}
+
+/* TITULOS */
+
+.titulo{
+    font-size:35px;
+    margin-bottom:10px;
+    color:gold;
+}
+
+.descricao{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+/* LABELS */
+
+label{
+    display:block;
+    font-size:20px;
+    margin-bottom:10px;
+    color:white;
+}
+
+.obrigatorio{
+    color:red;
+}
+
+/* INPUTS */
+
+input,
+textarea,
+select{
+    width:100%;
+
+    padding:15px;
+
+    margin-top:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0f172a;
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    border:2px solid transparent;
+
+    transition:0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border-color:gold;
+    box-shadow:0 0 10px gold;
+}
+
+textarea{
+    resize:none;
+    height:130px;
+}
+
+/* BOTÃO */
+
+.botao{
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(45deg,gold,orange);
+
+    color:black;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+    animation:pulsar 2s infinite;
+}
+
+.botao:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 25px gold;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+@keyframes subir{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes pulsar{
+
+    0%{
+        box-shadow:0 0 10px gold;
+    }
+
+    50%{
+        box-shadow:0 0 25px orange;
+    }
+
+    100%{
+        box-shadow:0 0 10px gold;
+    }
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .banner h1{
+        font-size:32px;
+    }
+
+    .titulo{
+        font-size:28px;
+    }
+
+    label{
+        font-size:17px;
+    }
+
+    .sidebar{
+        width:260px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENU SUPERIOR -->
+
+<header class="topo">
+
+    <div class="logo">
+        🍎 BLOX FRUITS
+    </div>
+
+    <div class="menu-btn" onclick="abrirMenu()">
+        ☰
+    </div>
+
+</header>
+
+<!-- MENU LATERAL -->
+
+<div class="sidebar" id="sidebar">
+
+    <span class="fechar" onclick="fecharMenu()">
+        ✖
+    </span>
+    
+    <a href=" bloxfruits.index.html">🏠 Início</a>
+    <a href="bloxfruits2.html.html">🍎 Frutas</a>
+    <a href="bloxfruits3.html.html">⚔️ Espadas</a>
+    <a href="bloxfruits4.html.html">👤 Raças</a>
+    <a href="bloxfruits5.html.html">🔫 Armas</a>
+    <a href="bloxfruits6.html.html">🥋 Estilo de Luta</a>
+    <a href="bloxfruits7.html.html">✨ Reworks</a>
+    <a href="bloxfruits8.html.html">📄 Formulário</a>
+    
+    <a href=" bloxfruits.index.html">🏠 Início</a>
+    
+</div>
+
+<!-- CONTEÚDO -->
+
+<div class="conteudo">
+
+    <!-- TOPO -->
+
+    <div class="banner">
+
+        <h1>🔥 Formulário Blox Fruits 🔥</h1>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="card">
+
+        <div class="titulo">
+            Informações do Jogador
+        </div>
+
+        <div class="descricao">
+            Preencha o formulário abaixo sobre sua experiência no Blox Fruits.
+        </div>
+
+    </div>
+
+    <!-- NOME -->
+
+    <div class="card">
+
+        <label>
+            Nome
+            <span class="obrigatorio">*</span>
+
+            <input type="text" placeholder="Digite seu nome">
+        </label>
+
+    </div>
+
+    <!-- TURMA -->
+
+    <div class="card">
+
+        <label>
+            Turma
+            <span class="obrigatorio">*</span>
+
+            <input type="text" placeholder="Digite sua turma">
+        </label>
+
+    </div>
+
+    <!-- JOGOU -->
+
+    <div class="card">
+
+        <label>
+            Você já jogou Blox Fruits?
+
+            <select>
+                <option>Sim</option>
+                <option>Não</option>
+            </select>
+
+        </label>
+
+    </div>
+
+    <!-- GOSTOU -->
+
+    <div class="card">
+
+        <label>
+            Você gostou do jogo?
+
+            <select>
+                <option>Muito</option>
+                <option>Mais ou menos</option>
+                <option>Não gostei</option>
+            </select>
+
+        </label>
+
+    </div>
+
+    <!-- FRUTA FAVORITA -->
+
+    <div class="card">
+
+        <label>
+            Qual sua fruta favorita?
+
+            <select>
+
+                <option>Rocket</option>
+                <option>Spin</option>
+                <option>Chop</option>
+                <option>Spring</option>
+                <option>Bomb</option>
+                <option>Smoke</option>
+                <option>Spike</option>
+                <option>Flame</option>
+                <option>Falcon</option>
+                <option>Ice</option>
+                <option>Sand</option>
+                <option>Dark</option>
+                <option>Diamond</option>
+                <option>Light</option>
+                <option>Rubber</option>
+                <option>Barrier</option>
+                <option>Ghost</option>
+                <option>Magma</option>
+                <option>Quake</option>
+                <option>Buddha</option>
+                <option>Love</option>
+                <option>Spider</option>
+                <option>Sound</option>
+                <option>Phoenix</option>
+                <option>Portal</option>
+                <option>Rumble</option>
+                <option>Pain</option>
+                <option>Blizzard</option>
+                <option>Gravity</option>
+                <option>Mammoth</option>
+                <option>T-Rex</option>
+                <option>Dough</option>
+                <option>Shadow</option>
+                <option>Venom</option>
+                <option>Control</option>
+                <option>Spirit</option>
+                <option>Leopard</option>
+                <option>Kitsune</option>
+                <option>Dragon</option>
+
+            </select>
+
+        </label>
+
+    </div>
+
+    <!-- COMENTÁRIO -->
+
+    <div class="card">
+
+        <label>
+            Comentários
+
+            <textarea placeholder="Fale sobre sua aventura no Blox Fruits..."></textarea>
+
+        </label>
+
+    </div>
+
+    <!-- BOTÃO -->
+
+    <button class="botao">
+        🚀 Enviar Formulário
+    </button>
+
+</div>
+
+<!-- SCRIPT -->
+
+<script>
+
+function abrirMenu(){
+    document.getElementById("sidebar").classList.add("ativo");
+}
+
+function fecharMenu(){
+    document.getElementById("sidebar").classList.remove("ativo");
+}
+
+</script>
+
+</body>
+</html>

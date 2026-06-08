@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Frutas Atualizadas - Blox Fruits 2026</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* MENU SUPERIOR */
+
+.topo{
+    width:100%;
+    height:50px;
+
+    background:#111827;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 25px;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    z-index:1000;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.logo{
+    font-size:28px;
+    color:gold;
+    font-weight:bold;
+}
+
+/* BOTÃO MENU */
+
+.menu-btn{
+    font-size:35px;
+    cursor:pointer;
+    color:white;
+    transition:0.3s;
+}
+
+.menu-btn:hover{
+    color:gold;
+}
+
+/* MENU LATERAL */
+
+.sidebar{
+    position:fixed;
+
+    top:0;
+    left:-300px;
+
+    width:300px;
+    height:100vh;
+
+    background:#111827;
+
+    padding:25px;
+
+    transition:0.5s;
+
+    z-index:2000;
+
+    overflow-y:auto;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.6);
+}
+
+.sidebar.ativo{
+    left:0;
+}
+
+/* FECHAR */
+
+.fechar{
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+
+    display:block;
+    margin-bottom:30px;
+}
+
+/* LINKS */
+
+.sidebar a{
+    display:block;
+
+    color:white;
+    text-decoration:none;
+
+    padding:15px;
+    margin-bottom:12px;
+
+    background:#1e293b;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+    font-size:18px;
+}
+
+.sidebar a:hover{
+    background:gold;
+    color:black;
+    transform:translateX(5px);
+}
+
+/* CONTEÚDO */
+
+.conteudo{
+    padding:120px 20px 40px;
+}
+
+/* TÍTULO */
+
+h1{
+    text-align:center;
+    color:gold;
+    margin-bottom:35px;
+    font-size:45px;
+
+    text-shadow:0 0 15px gold;
+}
+
+/* TABELA */
+
+.tabela{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+
+    background:#111827;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+th{
+    background:gold;
+    color:black;
+
+    padding:16px;
+
+    font-size:18px;
+}
+
+td{
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:1px solid #2d3748;
+
+    transition:0.3s;
+}
+
+tr:hover{
+    background:#1e293b;
+}
+
+/* TIPOS */
+
+.paramecia{
+    color:#ff9800;
+    font-weight:bold;
+}
+
+.logia{
+    color:#00d9ff;
+    font-weight:bold;
+}
+
+.zoan{
+    color:#ff4d4d;
+    font-weight:bold;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:30px;
+    }
+
+    th, td{
+        font-size:13px;
+        padding:10px;
+    }
+
+    .sidebar{
+        width:260px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOPO -->
+
+<header class="topo">
+
+    <div class="logo">
+        🍎 BLOX FRUITS
+    </div>
+
+    <div class="menu-btn" onclick="abrirMenu()">
+        ☰
+    </div>
+
+</header>
+
+<!-- MENU LATERAL -->
+
+<div class="sidebar" id="sidebar">
+
+    <span class="fechar" onclick="fecharMenu()">
+        ✖
+    </span>
+
+    
+    <a href="bloxfruits2.html.html">🍎 Frutas</a>
+    <a href="bloxfruits3.html.html">⚔️ Espadas</a>
+    <a href="bloxfruits4.html.html">👤 Raças</a>
+    <a href="bloxfruits5.html.html">🔫 Armas</a>
+    <a href="bloxfruits6.html.html">🥋 Estilo de Luta</a>
+    <a href="bloxfruits7.html.html">✨ Reworks</a>
+    <a href="bloxfruits8.html.html">📄 Formulário</a>
+    
+
+</div>
+
+<!-- CONTEÚDO -->
+
+<div class="conteudo">
+
+<h1>🍎 Todas as Frutas do Blox Fruits 2026 🍎</h1>
+
+<div class="tabela">
+
+<table>
+
+<thead>
+
+<tr>
+    <th>Fruta</th>
+    <th>Tipo</th>
+    <th>Preço</th>
+    <th>Robux</th>
+    <th>Raridade</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr><td>Rocket</td><td class="paramecia">Paramecia</td><td>5.000</td><td>50</td><td>Comum</td></tr>
+<tr><td>Spin</td><td class="paramecia">Paramecia</td><td>7.500</td><td>75</td><td>Comum</td></tr>
+<tr><td>Blade</td><td class="paramecia">Paramecia</td><td>30.000</td><td>100</td><td>Comum</td></tr>
+<tr><td>Spring</td><td class="paramecia">Paramecia</td><td>60.000</td><td>180</td><td>Comum</td></tr>
+<tr><td>Bomb</td><td class="paramecia">Paramecia</td><td>80.000</td><td>220</td><td>Comum</td></tr>
+<tr><td>Smoke</td><td class="logia">Logia</td><td>100.000</td><td>250</td><td>Comum</td></tr>
+<tr><td>Spike</td><td class="paramecia">Paramecia</td><td>180.000</td><td>380</td><td>Comum</td></tr>
+<tr><td>Flame</td><td class="logia">Logia</td><td>250.000</td><td>550</td><td>Rara</td></tr>
+<tr><td>Falcon</td><td class="zoan">Zoan</td><td>300.000</td><td>650</td><td>Rara</td></tr>
+<tr><td>Ice</td><td class="logia">Logia</td><td>350.000</td><td>750</td><td>Rara</td></tr>
+<tr><td>Sand</td><td class="logia">Logia</td><td>420.000</td><td>850</td><td>Rara</td></tr>
+<tr><td>Dark</td><td class="logia">Logia</td><td>500.000</td><td>950</td><td>Rara</td></tr>
+<tr><td>Diamond</td><td class="paramecia">Paramecia</td><td>600.000</td><td>1.000</td><td>Rara</td></tr>
+<tr><td>Light</td><td class="logia">Logia</td><td>650.000</td><td>1.100</td><td>Rara</td></tr>
+<tr><td>Rubber</td><td class="paramecia">Paramecia</td><td>750.000</td><td>1.200</td><td>Rara</td></tr>
+<tr><td>Barrier</td><td class="paramecia">Paramecia</td><td>800.000</td><td>1.250</td><td>Rara</td></tr>
+<tr><td>Ghost</td><td class="paramecia">Paramecia</td><td>940.000</td><td>1.275</td><td>Rara</td></tr>
+<tr><td>Magma</td><td class="logia">Logia</td><td>960.000</td><td>1.300</td><td>Lendária</td></tr>
+<tr><td>Quake</td><td class="paramecia">Paramecia</td><td>1.000.000</td><td>1.500</td><td>Lendária</td></tr>
+<tr><td>Buddha</td><td class="zoan">Zoan</td><td>1.200.000</td><td>1.650</td><td>Lendária</td></tr>
+<tr><td>Love</td><td class="paramecia">Paramecia</td><td>1.300.000</td><td>1.700</td><td>Lendária</td></tr>
+<tr><td>Spider</td><td class="paramecia">Paramecia</td><td>1.500.000</td><td>1.800</td><td>Lendária</td></tr>
+<tr><td>Sound</td><td class="paramecia">Paramecia</td><td>1.700.000</td><td>1.900</td><td>Lendária</td></tr>
+<tr><td>Phoenix</td><td class="zoan">Zoan</td><td>1.800.000</td><td>2.000</td><td>Lendária</td></tr>
+<tr><td>Portal</td><td class="paramecia">Paramecia</td><td>1.900.000</td><td>2.000</td><td>Lendária</td></tr>
+<tr><td>Rumble</td><td class="logia">Logia</td><td>2.100.000</td><td>2.100</td><td>Lendária</td></tr>
+<tr><td>Pain</td><td class="paramecia">Paramecia</td><td>2.300.000</td><td>2.200</td><td>Lendária</td></tr>
+<tr><td>Blizzard</td><td class="logia">Logia</td><td>2.400.000</td><td>2.250</td><td>Lendária</td></tr>
+<tr><td>Gravity</td><td class="paramecia">Paramecia</td><td>2.500.000</td><td>2.300</td><td>Mítica</td></tr>
+<tr><td>Mammoth</td><td class="zoan">Zoan</td><td>2.700.000</td><td>2.350</td><td>Mítica</td></tr>
+<tr><td>T-Rex</td><td class="zoan">Zoan</td><td>2.700.000</td><td>2.350</td><td>Mítica</td></tr>
+<tr><td>Dough</td><td class="paramecia">Paramecia</td><td>2.800.000</td><td>2.400</td><td>Mítica</td></tr>
+<tr><td>Shadow</td><td class="paramecia">Paramecia</td><td>2.900.000</td><td>2.425</td><td>Mítica</td></tr>
+<tr><td>Venom</td><td class="paramecia">Paramecia</td><td>3.000.000</td><td>2.450</td><td>Mítica</td></tr>
+<tr><td>Control</td><td class="paramecia">Paramecia</td><td>3.200.000</td><td>2.500</td><td>Mítica</td></tr>
+<tr><td>Spirit</td><td class="paramecia">Paramecia</td><td>3.400.000</td><td>2.550</td><td>Mítica</td></tr>
+<tr><td>Gas</td><td class="paramecia">Paramecia</td><td>3.200.000</td><td>2.500</td><td>Mítica</td></tr>
+<tr><td>Leopard</td><td class="zoan">Zoan</td><td>5.000.000</td><td>3.000</td><td>Mítica</td></tr>
+<tr><td>Yeti</td><td class="zoan">Zoan</td><td>5.000.000</td><td>3.000</td><td>Mítica</td></tr>
+<tr><td>Kitsune</td><td class="zoan">Zoan</td><td>8.000.000</td><td>4.000</td><td>Mítica</td></tr>
+<tr><td>Dragon</td><td class="zoan">Zoan</td><td>15.000.000</td><td>5.000</td><td>Mítica</td></tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script>
+
+function abrirMenu(){
+    document.getElementById("sidebar").classList.add("ativo");
+}
+
+function fecharMenu(){
+    document.getElementById("sidebar").classList.remove("ativo");
+}
+
+</script>
+
+</body>
+</html>
